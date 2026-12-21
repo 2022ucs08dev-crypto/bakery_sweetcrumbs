@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Sweet Crumbs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="logo" href="index.html">🍰 Sweet Crumbs</a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="specials.html">Specials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html" class="auth-link">Login</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+</header>
+
+<main class="section page-main">
+  <div class="section-heading"><p class="eyebrow">Baked with love</p><h1>Our Bakery Menu</h1><p>Choose a treat and add it to your cart.</p></div>
+  <div class="cards"><article class="product-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Cake"><div class="card-body"><h3>Chocolate Cake</h3><p>Rich chocolate sponge with smooth chocolate cream.</p><strong>₹450</strong><button onclick="addToCart('Chocolate Cake',450)">Add to Cart</button></div></article><article class="product-card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Vanilla Cupcake"><div class="card-body"><h3>Vanilla Cupcake</h3><p>Soft vanilla cupcake with a creamy topping.</p><strong>₹120</strong><button onclick="addToCart('Vanilla Cupcake',120)">Add to Cart</button></div></article><article class="product-card"><img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=600" alt="Fresh Pastry"><div class="card-body"><h3>Fresh Pastry</h3><p>Delicate layers with a delicious cream filling.</p><strong>₹100</strong><button onclick="addToCart('Fresh Pastry',100)">Add to Cart</button></div></article><article class="product-card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Croissant"><div class="card-body"><h3>Croissant</h3><p>Golden, flaky and freshly baked.</p><strong>₹90</strong><button onclick="addToCart('Croissant',90)">Add to Cart</button></div></article><article class="product-card"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600" alt="Strawberry Cake"><div class="card-body"><h3>Strawberry Cake</h3><p>A light cake with strawberry flavour.</p><strong>₹500</strong><button onclick="addToCart('Strawberry Cake',500)">Add to Cart</button></div></article><article class="product-card"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Cookies Box"><div class="card-body"><h3>Cookies Box</h3><p>A box of crunchy, buttery cookies.</p><strong>₹180</strong><button onclick="addToCart('Cookies Box',180)">Add to Cart</button></div></article></div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Sweet Crumbs Bakery. All Rights Reserved.</p>
+  <p><a href="orders.html">My Orders</a> · <a href="contact.html">Contact Us</a></p>
+</footer>
+<script src="script.js"></script>
+</body></html>

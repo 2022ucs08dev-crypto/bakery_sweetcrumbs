@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | Sweet Crumbs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="logo" href="index.html">🍰 Sweet Crumbs</a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="specials.html">Specials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html">Login</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+</header>
+
+<main class="section page-main">
+  <div class="section-heading"><p class="eyebrow">Your bakery purchases</p><h1>My Orders</h1><p>Your order history will appear here after you place an order.</p></div>
+  <div class="empty-state"><div class="empty-icon">🧁</div><h2>No orders yet</h2><p>Ready to find your new favourite treat?</p><a class="btn primary" href="menu.html">Browse Menu</a></div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Sweet Crumbs Bakery. All Rights Reserved.</p>
+  <p><a href="orders.html">My Orders</a> · <a href="contact.html">Contact Us</a></p>
+</footer>
+<script src="script.js"></script>
+</body></html>

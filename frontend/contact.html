@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Sweet Crumbs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="logo" href="index.html">🍰 Sweet Crumbs</a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="login.html" class="auth-link">Login</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="specials.html">Specials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html">Login</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+</header>
+
+<main class="section page-main">
+  <div class="section-heading"><p class="eyebrow">We would love to hear from you</p><h1>Contact Us</h1><p>Send us a message about your order or bakery enquiry.</p></div>
+  <form class="form-card" onsubmit="submitDemoForm(event,'Thank you! Your message has been recorded in this demo.')">
+    <label>Your Name<input required type="text" placeholder="Enter your name"></label>
+    <label>Email Address<input required type="email" placeholder="Enter your email"></label>
+    <label>Message<textarea required rows="5" placeholder="Write your message"></textarea></label>
+    <button class="btn primary" type="submit">Send Message</button>
+  </form>
+  <div class="contact-info"><p><strong>Email:</strong> sweetcrumbs@example.com</p><p><strong>Phone:</strong> +91 98765 43210</p></div>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Sweet Crumbs Bakery. All Rights Reserved.</p>
+  <p><a href="orders.html">My Orders</a> · <a href="contact.html">Contact Us</a></p>
+</footer>
+<script src="script.js"></script>
+</body></html>
