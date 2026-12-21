@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Sweet Crumbs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="logo" href="index.html">🍰 Sweet Crumbs</a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="specials.html">Specials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="login.html">Login</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+</header>
+
+<main class="section page-main">
+  <form class="form-card" onsubmit="submitDemoForm(event,'Registration demo submitted. Database registration will be added with Flask and MySQL.')">
+    <div class="section-heading"><p class="eyebrow">Join Sweet Crumbs</p><h1>Create Account</h1></div>
+    <label>Full Name<input required type="text" placeholder="Enter your full name"></label>
+    <label>Email Address<input required type="email" placeholder="Enter your email"></label>
+    <label>Password<input required type="password" minlength="6" placeholder="Create a password"></label>
+    <label>Confirm Password<input required type="password" minlength="6" placeholder="Confirm your password"></label>
+    <button class="btn primary full-btn" type="submit">Register</button>
+    <p class="form-note">Already registered? <a href="login.html">Login</a></p>
+  </form>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Sweet Crumbs Bakery. All Rights Reserved.</p>
+  <p><a href="orders.html">My Orders</a> · <a href="contact.html">Contact Us</a></p>
+</footer>
+<script src="script.js"></script>
+</body></html>
